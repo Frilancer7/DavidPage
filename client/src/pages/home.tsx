@@ -70,21 +70,11 @@ export default function Home() {
             <div className="relative animate-slide-up-delayed">
               <div className="relative group">
                 <img 
-                  src="https://images.unsplash.com/photo-1551698618-1dfe5d97d256?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=800&q=80" 
-                  alt="Криштиану Роналду с мячом" 
-                  className="w-full h-auto rounded-2xl shadow-2xl border-4 border-yellow-400/30 aspect-[3/4] object-cover"
+                  src="https://images.unsplash.com/photo-1579952363873-27d3bfad9c0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                  alt="Криштиану Роналду" 
+                  className="w-full h-auto rounded-2xl shadow-2xl border-4 border-yellow-400/30"
                 />
                 <div className="absolute -inset-4 bg-gradient-to-r from-yellow-400/20 to-green-400/20 rounded-3xl blur-xl opacity-50 group-hover:opacity-75 transition-opacity duration-500" />
-                
-                {/* Football overlay elements */}
-                <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-sm rounded-full p-2 shadow-lg">
-                  <div className="text-xl">⚽</div>
-                </div>
-                
-                {/* CR7 badge */}
-                <div className="absolute bottom-4 right-4 bg-yellow-400/90 backdrop-blur-sm rounded-lg px-3 py-1 shadow-lg">
-                  <div className="text-black font-bold text-sm">CR7</div>
-                </div>
               </div>
             </div>
           </div>
@@ -125,48 +115,6 @@ export default function Home() {
           <h2 className="text-4xl md:text-5xl font-bold text-white text-center mb-12">
             ТРОФЕИ И ДОСТИЖЕНИЯ
           </h2>
-          
-          {/* Ballon d'Or Highlight */}
-          <div className="mb-16 bg-gradient-to-r from-yellow-500/20 to-yellow-600/20 backdrop-blur-sm rounded-2xl p-8 border border-yellow-400/30">
-            <div className="grid lg:grid-cols-2 gap-8 items-center">
-              <div className="space-y-6">
-                <div className="flex items-center space-x-4">
-                  <div className="text-6xl">🏆</div>
-                  <div>
-                    <h3 className="text-3xl font-bold text-yellow-400">Золотой мяч 2013</h3>
-                    <p className="text-white/90 text-lg">Первый трофей в Реал Мадриде</p>
-                  </div>
-                </div>
-                <p className="text-white/80 leading-relaxed">
-                  В 2013 году Криштиану Роналду получил свой второй Золотой мяч, 
-                  первый в составе Реал Мадрида. Этот момент стал началом золотой эры 
-                  в мадридском клубе.
-                </p>
-                <div className="flex space-x-4 text-sm text-yellow-400">
-                  <span>• 69 голов в сезоне</span>
-                  <span>• Рекорд Реал Мадрида</span>
-                  <span>• Лучший игрок года</span>
-                </div>
-              </div>
-              
-              <div className="relative">
-                <div className="relative group">
-                  <img 
-                    src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
-                    alt="Криштиану Роналду празднует с трофеем" 
-                    className="w-full h-auto rounded-xl shadow-2xl border-2 border-yellow-400/50"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-yellow-500/20 to-transparent rounded-xl" />
-                  <div className="absolute -inset-2 bg-gradient-to-r from-yellow-400/30 to-white/20 rounded-2xl blur-lg opacity-50 group-hover:opacity-75 transition-opacity duration-500" />
-                </div>
-                
-                {/* Trophy overlay icon */}
-                <div className="absolute top-4 right-4 bg-yellow-400/90 rounded-full p-3 shadow-lg">
-                  <div className="text-2xl">🏆</div>
-                </div>
-              </div>
-            </div>
-          </div>
           
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {/* Champions League */}
@@ -231,56 +179,6 @@ export default function Home() {
                 <div>
                   <h3 className="text-xl font-bold text-yellow-400">Евро 2016</h3>
                   <p className="text-white/80">Чемпион Европы</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Action Photo Section */}
-      <section className="py-16 px-4">
-        <div className="max-w-7xl mx-auto">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div className="relative">
-              <img 
-                src="https://images.unsplash.com/photo-1614632537190-23e4b6f7c0a3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=800&q=80" 
-                alt="Мяч Лиги чемпионов" 
-                className="w-full h-auto rounded-2xl shadow-2xl border-3 border-yellow-400/40 aspect-square object-cover"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent rounded-2xl" />
-              <div className="absolute bottom-6 left-6 text-white">
-                <div className="text-2xl font-bold">ЛИГА ЧЕМПИОНОВ</div>
-                <div className="text-yellow-400">Король турнира</div>
-              </div>
-            </div>
-            
-            <div className="space-y-6">
-              <h3 className="text-3xl md:text-4xl font-bold text-white">
-                КОРОЛЬ ЛИГИ ЧЕМПИОНОВ
-              </h3>
-              <p className="text-white/90 text-lg leading-relaxed">
-                Криштиану Роналду - абсолютный рекордсмен Лиги чемпионов. Его достижения 
-                в главном европейском турнире непревзойденны: больше всех голов, больше всех 
-                побед, больше всех трофеев. Он навсегда изменил историю этого турнира.
-              </p>
-              
-              <div className="grid grid-cols-2 gap-4">
-                <div className="bg-white/5 backdrop-blur-sm rounded-lg p-4 border border-white/10">
-                  <div className="text-2xl font-bold text-yellow-400 mb-1">140</div>
-                  <div className="text-white/80 text-sm">Голов в ЛЧ</div>
-                </div>
-                <div className="bg-white/5 backdrop-blur-sm rounded-lg p-4 border border-white/10">
-                  <div className="text-2xl font-bold text-yellow-400 mb-1">5</div>
-                  <div className="text-white/80 text-sm">Трофеев ЛЧ</div>
-                </div>
-                <div className="bg-white/5 backdrop-blur-sm rounded-lg p-4 border border-white/10">
-                  <div className="text-2xl font-bold text-yellow-400 mb-1">183</div>
-                  <div className="text-white/80 text-sm">Матчей в ЛЧ</div>
-                </div>
-                <div className="bg-white/5 backdrop-blur-sm rounded-lg p-4 border border-white/10">
-                  <div className="text-2xl font-bold text-yellow-400 mb-1">42</div>
-                  <div className="text-white/80 text-sm">Голевые передачи</div>
                 </div>
               </div>
             </div>
