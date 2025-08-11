@@ -152,8 +152,8 @@ export default function Home() {
               <div className="relative">
                 <div className="relative group">
                   <img 
-                    src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
-                    alt="Криштиану Роналду с Золотым мячом в Реал Мадриде" 
+                    src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                    alt="Криштиану Роналду празднует с трофеем" 
                     className="w-full h-auto rounded-xl shadow-2xl border-2 border-yellow-400/50"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-yellow-500/20 to-transparent rounded-xl" />
