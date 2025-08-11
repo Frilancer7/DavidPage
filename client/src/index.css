@@ -137,6 +137,10 @@
   .animate-slide-up-delayed-more {
     animation: slideUp 0.8s ease-out 0.4s both;
   }
+  
+  .bg-gradient-radial {
+    background: radial-gradient(circle, var(--tw-gradient-stops));
+  }
 }
 
 @keyframes fadeIn {
