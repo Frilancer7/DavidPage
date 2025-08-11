@@ -1,6 +1,6 @@
 # Overview
 
-This is a personal portfolio website for "Давид" built as a full-stack web application. The project features a clean, minimalist design with a focus on visual presentation. It's structured as a modern React application with an Express.js backend, utilizing TypeScript throughout for type safety. The architecture supports both development and production environments with proper build processes and database integration capabilities.
+This is a comprehensive fan website dedicated to Cristiano Ronaldo (CR7) built as a full-stack web application. The project features a football-themed design showcasing Ronaldo's career statistics, trophies, achievements, and career timeline. It's structured as a modern React single-page application with an Express.js backend, utilizing TypeScript throughout for type safety. The site includes authentic data about Ronaldo's career with a professional sports website aesthetic.
 
 # User Preferences
 

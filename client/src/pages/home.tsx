@@ -1,72 +1,249 @@
 export default function Home() {
   return (
-    <div className="font-inter min-h-screen bg-gradient-to-br from-slate-50 via-white to-blue-50 dark:from-slate-900 dark:via-slate-800 dark:to-slate-900">
-      {/* Modern Background Elements */}
+    <div className="font-inter min-h-screen bg-gradient-to-br from-green-900 via-emerald-800 to-green-900">
+      {/* Football Stadium Background */}
       <div className="fixed inset-0 -z-10">
-        {/* Gradient mesh background */}
-        <div className="absolute inset-0 bg-gradient-to-br from-blue-50/50 via-transparent to-purple-50/30 dark:from-blue-950/30 dark:via-transparent dark:to-purple-950/20" />
-        
-        {/* Floating geometric shapes */}
-        <div className="absolute top-1/4 left-1/4 w-64 h-64 bg-blue-200/20 dark:bg-blue-800/20 rounded-full blur-3xl animate-pulse" />
-        <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-purple-200/20 dark:bg-purple-800/20 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '2s' }} />
+        <div 
+          className="absolute inset-0 bg-cover bg-center opacity-20"
+          style={{
+            backgroundImage: `url('https://images.unsplash.com/photo-1522778119026-d647f0596c20?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80')`
+          }}
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-green-900/80 via-emerald-800/60 to-green-900/80" />
       </div>
 
-      {/* Main Container */}
-      <main className="min-h-screen flex items-center justify-center px-4 py-8 relative">
-        <div className="max-w-4xl mx-auto w-full">
-          
-          {/* Hero Section */}
-          <section className="text-center space-y-8 animate-fade-in">
-            
-            {/* Name Display */}
-            <div className="space-y-6 animate-slide-up">
-              <h1 className="text-6xl md:text-8xl lg:text-9xl font-extralight tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-gray-900 via-blue-800 to-gray-900 dark:from-white dark:via-blue-300 dark:to-white mb-4">
-                Давид
-              </h1>
-              <div className="flex justify-center">
-                <div className="w-32 h-0.5 bg-gradient-to-r from-transparent via-blue-500 to-transparent rounded-full" />
-              </div>
+      {/* Navigation */}
+      <nav className="fixed top-0 w-full z-50 bg-black/20 backdrop-blur-md border-b border-white/10">
+        <div className="max-w-7xl mx-auto px-4 py-4">
+          <div className="flex justify-between items-center">
+            <div className="text-2xl font-bold text-white">CR7</div>
+            <div className="hidden md:flex space-x-8 text-white/80">
+              <a href="#hero" className="hover:text-white transition-colors">Главная</a>
+              <a href="#stats" className="hover:text-white transition-colors">Статистика</a>
+              <a href="#trophies" className="hover:text-white transition-colors">Трофеи</a>
+              <a href="#career" className="hover:text-white transition-colors">Карьера</a>
             </div>
-            
-            {/* Image Container */}
-            <div className="relative max-w-md mx-auto mt-12 animate-slide-up-delayed">
-              <div className="relative group">
-                <img 
-                  src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
-                  alt="Давид - Professional Portrait" 
-                  className="w-full h-auto rounded-3xl shadow-xl group-hover:shadow-2xl transition-all duration-500 aspect-square object-cover border-4 border-white/10 dark:border-gray-800/30"
-                />
-                
-                {/* Modern gradient overlay */}
-                <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-blue-500/5 via-transparent to-purple-600/5 pointer-events-none" />
-                
-                {/* Subtle glow effect */}
-                <div className="absolute -inset-2 rounded-3xl bg-gradient-to-br from-blue-400/20 to-purple-600/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 blur-xl -z-10" />
-              </div>
-            </div>
-            
-            {/* Modern Details */}
-            <div className="mt-16 space-y-8 animate-slide-up-delayed-more">
-              {/* Modern decorative elements */}
-              <div className="flex justify-center items-center space-x-3">
-                <div className="w-2 h-2 bg-gradient-to-r from-blue-400 to-blue-600 rounded-full animate-pulse" />
-                <div className="w-1 h-8 bg-gradient-to-b from-blue-400 to-purple-500 rounded-full opacity-40" />
-                <div className="w-2 h-2 bg-gradient-to-r from-purple-400 to-purple-600 rounded-full animate-pulse" style={{ animationDelay: '1s' }} />
+          </div>
+        </div>
+      </nav>
+
+      {/* Hero Section */}
+      <section id="hero" className="pt-20 pb-16 px-4">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <div className="space-y-8 animate-slide-up">
+              <div className="space-y-4">
+                <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold text-white leading-tight">
+                  CRISTIANO
+                  <span className="block text-4xl md:text-6xl lg:text-7xl text-yellow-400">RONALDO</span>
+                </h1>
+                <div className="flex items-center space-x-4">
+                  <div className="text-6xl font-bold text-yellow-400">7</div>
+                  <div className="text-white/80">
+                    <div className="text-xl font-semibold">THE GOAT</div>
+                    <div className="text-sm">Greatest of All Time</div>
+                  </div>
+                </div>
               </div>
               
-              {/* Modern tagline */}
-              <div className="space-y-2">
-                <p className="text-gray-600 dark:text-gray-300 text-lg md:text-xl font-light tracking-wide">
-                  Creative • Professional • Modern
-                </p>
-                <div className="w-16 h-px bg-gradient-to-r from-transparent via-gray-400 to-transparent mx-auto" />
+              <p className="text-xl text-white/90 leading-relaxed">
+                Португальский футболист, нападающий клуба «Аль-Насср» и капитан сборной Португалии. 
+                Признан одним из лучших футболистов в истории.
+              </p>
+              
+              <div className="flex flex-wrap gap-4">
+                <div className="bg-white/10 backdrop-blur-sm rounded-lg px-6 py-3 border border-white/20">
+                  <div className="text-2xl font-bold text-yellow-400">850+</div>
+                  <div className="text-white/80 text-sm">Голов в карьере</div>
+                </div>
+                <div className="bg-white/10 backdrop-blur-sm rounded-lg px-6 py-3 border border-white/20">
+                  <div className="text-2xl font-bold text-yellow-400">32</div>
+                  <div className="text-white/80 text-sm">Трофея</div>
+                </div>
+                <div className="bg-white/10 backdrop-blur-sm rounded-lg px-6 py-3 border border-white/20">
+                  <div className="text-2xl font-bold text-yellow-400">5x</div>
+                  <div className="text-white/80 text-sm">Золотой мяч</div>
+                </div>
               </div>
             </div>
             
-          </section>
-          
+            <div className="relative animate-slide-up-delayed">
+              <div className="relative group">
+                <img 
+                  src="https://images.unsplash.com/photo-1579952363873-27d3bfad9c0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                  alt="Криштиану Роналду" 
+                  className="w-full h-auto rounded-2xl shadow-2xl border-4 border-yellow-400/30"
+                />
+                <div className="absolute -inset-4 bg-gradient-to-r from-yellow-400/20 to-green-400/20 rounded-3xl blur-xl opacity-50 group-hover:opacity-75 transition-opacity duration-500" />
+              </div>
+            </div>
+          </div>
         </div>
-      </main>
+      </section>
+
+      {/* Stats Section */}
+      <section id="stats" className="py-16 px-4 bg-black/20 backdrop-blur-sm">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-4xl md:text-5xl font-bold text-white text-center mb-12">
+            СТАТИСТИКА КАРЬЕРЫ
+          </h2>
+          
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div className="text-center bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10">
+              <div className="text-4xl font-bold text-yellow-400 mb-2">850+</div>
+              <div className="text-white/80">Голы в карьере</div>
+            </div>
+            <div className="text-center bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10">
+              <div className="text-4xl font-bold text-yellow-400 mb-2">230+</div>
+              <div className="text-white/80">Голевые передачи</div>
+            </div>
+            <div className="text-center bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10">
+              <div className="text-4xl font-bold text-yellow-400 mb-2">1100+</div>
+              <div className="text-white/80">Матчи</div>
+            </div>
+            <div className="text-center bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10">
+              <div className="text-4xl font-bold text-yellow-400 mb-2">140+</div>
+              <div className="text-white/80">Голы за сборную</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Trophies Section */}
+      <section id="trophies" className="py-16 px-4">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-4xl md:text-5xl font-bold text-white text-center mb-12">
+            ТРОФЕИ И ДОСТИЖЕНИЯ
+          </h2>
+          
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {/* Champions League */}
+            <div className="bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10 hover:bg-white/10 transition-all duration-300">
+              <div className="flex items-center space-x-4 mb-4">
+                <div className="text-4xl">🏆</div>
+                <div>
+                  <h3 className="text-xl font-bold text-yellow-400">Лига чемпионов</h3>
+                  <p className="text-white/80">5 раз (2008, 2014, 2016, 2017, 2018)</p>
+                </div>
+              </div>
+            </div>
+            
+            {/* Ballon d'Or */}
+            <div className="bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10 hover:bg-white/10 transition-all duration-300">
+              <div className="flex items-center space-x-4 mb-4">
+                <div className="text-4xl">⚽</div>
+                <div>
+                  <h3 className="text-xl font-bold text-yellow-400">Золотой мяч</h3>
+                  <p className="text-white/80">5 раз (2008, 2013, 2014, 2016, 2017)</p>
+                </div>
+              </div>
+            </div>
+            
+            {/* Premier League */}
+            <div className="bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10 hover:bg-white/10 transition-all duration-300">
+              <div className="flex items-center space-x-4 mb-4">
+                <div className="text-4xl">🏅</div>
+                <div>
+                  <h3 className="text-xl font-bold text-yellow-400">Премьер-лига</h3>
+                  <p className="text-white/80">3 раза (2007, 2008, 2009)</p>
+                </div>
+              </div>
+            </div>
+            
+            {/* La Liga */}
+            <div className="bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10 hover:bg-white/10 transition-all duration-300">
+              <div className="flex items-center space-x-4 mb-4">
+                <div className="text-4xl">👑</div>
+                <div>
+                  <h3 className="text-xl font-bold text-yellow-400">Ла Лига</h3>
+                  <p className="text-white/80">2 раза (2012, 2017)</p>
+                </div>
+              </div>
+            </div>
+            
+            {/* Serie A */}
+            <div className="bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10 hover:bg-white/10 transition-all duration-300">
+              <div className="flex items-center space-x-4 mb-4">
+                <div className="text-4xl">⭐</div>
+                <div>
+                  <h3 className="text-xl font-bold text-yellow-400">Серия А</h3>
+                  <p className="text-white/80">2 раза (2019, 2020)</p>
+                </div>
+              </div>
+            </div>
+            
+            {/* Euro 2016 */}
+            <div className="bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10 hover:bg-white/10 transition-all duration-300">
+              <div className="flex items-center space-x-4 mb-4">
+                <div className="text-4xl">🇵🇹</div>
+                <div>
+                  <h3 className="text-xl font-bold text-yellow-400">Евро 2016</h3>
+                  <p className="text-white/80">Чемпион Европы</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Career Timeline */}
+      <section id="career" className="py-16 px-4 bg-black/20 backdrop-blur-sm">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-4xl md:text-5xl font-bold text-white text-center mb-12">
+            КАРЬЕРА
+          </h2>
+          
+          <div className="space-y-8">
+            <div className="flex items-center space-x-6 bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10">
+              <div className="text-2xl font-bold text-yellow-400 min-w-[80px]">2003-09</div>
+              <div className="flex-1">
+                <h3 className="text-xl font-bold text-white">Манчестер Юнайтед</h3>
+                <p className="text-white/80">118 голов в 292 матчах • 3 Премьер-лиги • 1 Лига чемпионов</p>
+              </div>
+            </div>
+            
+            <div className="flex items-center space-x-6 bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10">
+              <div className="text-2xl font-bold text-yellow-400 min-w-[80px]">2009-18</div>
+              <div className="flex-1">
+                <h3 className="text-xl font-bold text-white">Реал Мадрид</h3>
+                <p className="text-white/80">451 гол в 438 матчах • 2 Ла Лиги • 4 Лиги чемпионов</p>
+              </div>
+            </div>
+            
+            <div className="flex items-center space-x-6 bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10">
+              <div className="text-2xl font-bold text-yellow-400 min-w-[80px]">2018-21</div>
+              <div className="flex-1">
+                <h3 className="text-xl font-bold text-white">Ювентус</h3>
+                <p className="text-white/80">101 гол в 134 матчах • 2 Серии А • 2 Кубка Италии</p>
+              </div>
+            </div>
+            
+            <div className="flex items-center space-x-6 bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10">
+              <div className="text-2xl font-bold text-yellow-400 min-w-[80px]">2021-22</div>
+              <div className="flex-1">
+                <h3 className="text-xl font-bold text-white">Манчестер Юнайтед</h3>
+                <p className="text-white/80">24 гола в 38 матчах • Возвращение домой</p>
+              </div>
+            </div>
+            
+            <div className="flex items-center space-x-6 bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10">
+              <div className="text-2xl font-bold text-yellow-400 min-w-[80px]">2023-</div>
+              <div className="flex-1">
+                <h3 className="text-xl font-bold text-white">Аль-Насср</h3>
+                <p className="text-white/80">Новая глава в Саудовской Аравии</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="py-8 px-4 border-t border-white/10">
+        <div className="max-w-7xl mx-auto text-center">
+          <div className="text-6xl font-bold text-yellow-400 mb-4">CR7</div>
+          <p className="text-white/60">Величайший из всех времен</p>
+        </div>
+      </footer>
     </div>
   );
 }
