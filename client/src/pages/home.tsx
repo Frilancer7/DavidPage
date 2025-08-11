@@ -244,43 +244,43 @@ export default function Home() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="relative">
               <img 
-                src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000&q=80" 
-                alt="Криштиану Роналду в действии с мячом" 
-                className="w-full h-auto rounded-2xl shadow-2xl border-3 border-yellow-400/40 aspect-[4/5] object-cover"
+                src="https://images.unsplash.com/photo-1614632537190-23e4b6f7c0a3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=800&q=80" 
+                alt="Мяч Лиги чемпионов" 
+                className="w-full h-auto rounded-2xl shadow-2xl border-3 border-yellow-400/40 aspect-square object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent rounded-2xl" />
               <div className="absolute bottom-6 left-6 text-white">
-                <div className="text-2xl font-bold">В ДЕЙСТВИИ</div>
-                <div className="text-yellow-400">Мастерство владения мячом</div>
+                <div className="text-2xl font-bold">ЛИГА ЧЕМПИОНОВ</div>
+                <div className="text-yellow-400">Король турнира</div>
               </div>
             </div>
             
             <div className="space-y-6">
               <h3 className="text-3xl md:text-4xl font-bold text-white">
-                НЕВЕРОЯТНАЯ ТЕХНИКА
+                КОРОЛЬ ЛИГИ ЧЕМПИОНОВ
               </h3>
               <p className="text-white/90 text-lg leading-relaxed">
-                Криштиану Роналду известен своей исключительной техникой владения мячом, 
-                скоростью и точностью ударов. Его способность контролировать игру и 
-                создавать голевые моменты делает его одним из величайших футболистов всех времен.
+                Криштиану Роналду - абсолютный рекордсмен Лиги чемпионов. Его достижения 
+                в главном европейском турнире непревзойденны: больше всех голов, больше всех 
+                побед, больше всех трофеев. Он навсегда изменил историю этого турнира.
               </p>
               
               <div className="grid grid-cols-2 gap-4">
                 <div className="bg-white/5 backdrop-blur-sm rounded-lg p-4 border border-white/10">
-                  <div className="text-2xl font-bold text-yellow-400 mb-1">5.56</div>
-                  <div className="text-white/80 text-sm">Ударов за матч</div>
+                  <div className="text-2xl font-bold text-yellow-400 mb-1">140</div>
+                  <div className="text-white/80 text-sm">Голов в ЛЧ</div>
                 </div>
                 <div className="bg-white/5 backdrop-blur-sm rounded-lg p-4 border border-white/10">
-                  <div className="text-2xl font-bold text-yellow-400 mb-1">2.9</div>
-                  <div className="text-white/80 text-sm">Дриблинга за матч</div>
+                  <div className="text-2xl font-bold text-yellow-400 mb-1">5</div>
+                  <div className="text-white/80 text-sm">Трофеев ЛЧ</div>
                 </div>
                 <div className="bg-white/5 backdrop-blur-sm rounded-lg p-4 border border-white/10">
-                  <div className="text-2xl font-bold text-yellow-400 mb-1">89%</div>
-                  <div className="text-white/80 text-sm">Точность передач</div>
+                  <div className="text-2xl font-bold text-yellow-400 mb-1">183</div>
+                  <div className="text-white/80 text-sm">Матчей в ЛЧ</div>
                 </div>
                 <div className="bg-white/5 backdrop-blur-sm rounded-lg p-4 border border-white/10">
-                  <div className="text-2xl font-bold text-yellow-400 mb-1">1.2</div>
-                  <div className="text-white/80 text-sm">Голов за матч</div>
+                  <div className="text-2xl font-bold text-yellow-400 mb-1">42</div>
+                  <div className="text-white/80 text-sm">Голевые передачи</div>
                 </div>
               </div>
             </div>
