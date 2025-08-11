@@ -70,11 +70,21 @@ export default function Home() {
             <div className="relative animate-slide-up-delayed">
               <div className="relative group">
                 <img 
-                  src="https://images.unsplash.com/photo-1579952363873-27d3bfad9c0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
-                  alt="Криштиану Роналду" 
-                  className="w-full h-auto rounded-2xl shadow-2xl border-4 border-yellow-400/30"
+                  src="https://images.unsplash.com/photo-1551698618-1dfe5d97d256?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=800&q=80" 
+                  alt="Криштиану Роналду с мячом" 
+                  className="w-full h-auto rounded-2xl shadow-2xl border-4 border-yellow-400/30 aspect-[3/4] object-cover"
                 />
                 <div className="absolute -inset-4 bg-gradient-to-r from-yellow-400/20 to-green-400/20 rounded-3xl blur-xl opacity-50 group-hover:opacity-75 transition-opacity duration-500" />
+                
+                {/* Football overlay elements */}
+                <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-sm rounded-full p-2 shadow-lg">
+                  <div className="text-xl">⚽</div>
+                </div>
+                
+                {/* CR7 badge */}
+                <div className="absolute bottom-4 right-4 bg-yellow-400/90 backdrop-blur-sm rounded-lg px-3 py-1 shadow-lg">
+                  <div className="text-black font-bold text-sm">CR7</div>
+                </div>
               </div>
             </div>
           </div>
@@ -221,6 +231,56 @@ export default function Home() {
                 <div>
                   <h3 className="text-xl font-bold text-yellow-400">Евро 2016</h3>
                   <p className="text-white/80">Чемпион Европы</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Action Photo Section */}
+      <section className="py-16 px-4">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <div className="relative">
+              <img 
+                src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=1000&q=80" 
+                alt="Криштиану Роналду в действии с мячом" 
+                className="w-full h-auto rounded-2xl shadow-2xl border-3 border-yellow-400/40 aspect-[4/5] object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent rounded-2xl" />
+              <div className="absolute bottom-6 left-6 text-white">
+                <div className="text-2xl font-bold">В ДЕЙСТВИИ</div>
+                <div className="text-yellow-400">Мастерство владения мячом</div>
+              </div>
+            </div>
+            
+            <div className="space-y-6">
+              <h3 className="text-3xl md:text-4xl font-bold text-white">
+                НЕВЕРОЯТНАЯ ТЕХНИКА
+              </h3>
+              <p className="text-white/90 text-lg leading-relaxed">
+                Криштиану Роналду известен своей исключительной техникой владения мячом, 
+                скоростью и точностью ударов. Его способность контролировать игру и 
+                создавать голевые моменты делает его одним из величайших футболистов всех времен.
+              </p>
+              
+              <div className="grid grid-cols-2 gap-4">
+                <div className="bg-white/5 backdrop-blur-sm rounded-lg p-4 border border-white/10">
+                  <div className="text-2xl font-bold text-yellow-400 mb-1">5.56</div>
+                  <div className="text-white/80 text-sm">Ударов за матч</div>
+                </div>
+                <div className="bg-white/5 backdrop-blur-sm rounded-lg p-4 border border-white/10">
+                  <div className="text-2xl font-bold text-yellow-400 mb-1">2.9</div>
+                  <div className="text-white/80 text-sm">Дриблинга за матч</div>
+                </div>
+                <div className="bg-white/5 backdrop-blur-sm rounded-lg p-4 border border-white/10">
+                  <div className="text-2xl font-bold text-yellow-400 mb-1">89%</div>
+                  <div className="text-white/80 text-sm">Точность передач</div>
+                </div>
+                <div className="bg-white/5 backdrop-blur-sm rounded-lg p-4 border border-white/10">
+                  <div className="text-2xl font-bold text-yellow-400 mb-1">1.2</div>
+                  <div className="text-white/80 text-sm">Голов за матч</div>
                 </div>
               </div>
             </div>
