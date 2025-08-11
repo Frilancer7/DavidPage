@@ -70,11 +70,11 @@ export default function Home() {
             <div className="relative animate-slide-up-delayed">
               <div className="relative group">
                 <img 
-                  src="https://images.unsplash.com/photo-1579952363873-27d3bfad9c0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
-                  alt="Криштиану Роналду" 
-                  className="w-full h-auto rounded-2xl shadow-2xl border-4 border-yellow-400/30"
+                  src="/attached_assets/Ronaldo-removebg-preview_1754899077296.png" 
+                  alt="Криштиану Роналду - Манчестер Юнайтед" 
+                  className="w-full h-auto max-w-lg mx-auto rounded-2xl shadow-2xl border-4 border-red-500/40 bg-gradient-to-br from-red-50/10 to-red-100/10 backdrop-blur-sm"
                 />
-                <div className="absolute -inset-4 bg-gradient-to-r from-yellow-400/20 to-green-400/20 rounded-3xl blur-xl opacity-50 group-hover:opacity-75 transition-opacity duration-500" />
+                <div className="absolute -inset-4 bg-gradient-to-r from-red-500/30 to-red-700/30 rounded-3xl blur-xl opacity-50 group-hover:opacity-75 transition-opacity duration-500" />
               </div>
             </div>
           </div>
