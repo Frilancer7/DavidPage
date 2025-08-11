@@ -116,6 +116,48 @@ export default function Home() {
             ТРОФЕИ И ДОСТИЖЕНИЯ
           </h2>
           
+          {/* Ballon d'Or Highlight */}
+          <div className="mb-16 bg-gradient-to-r from-yellow-500/20 to-yellow-600/20 backdrop-blur-sm rounded-2xl p-8 border border-yellow-400/30">
+            <div className="grid lg:grid-cols-2 gap-8 items-center">
+              <div className="space-y-6">
+                <div className="flex items-center space-x-4">
+                  <div className="text-6xl">🏆</div>
+                  <div>
+                    <h3 className="text-3xl font-bold text-yellow-400">Золотой мяч 2013</h3>
+                    <p className="text-white/90 text-lg">Первый трофей в Реал Мадриде</p>
+                  </div>
+                </div>
+                <p className="text-white/80 leading-relaxed">
+                  В 2013 году Криштиану Роналду получил свой второй Золотой мяч, 
+                  первый в составе Реал Мадрида. Этот момент стал началом золотой эры 
+                  в мадридском клубе.
+                </p>
+                <div className="flex space-x-4 text-sm text-yellow-400">
+                  <span>• 69 голов в сезоне</span>
+                  <span>• Рекорд Реал Мадрида</span>
+                  <span>• Лучший игрок года</span>
+                </div>
+              </div>
+              
+              <div className="relative">
+                <div className="relative group">
+                  <img 
+                    src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                    alt="Криштиану Роналду с Золотым мячом в Реал Мадриде" 
+                    className="w-full h-auto rounded-xl shadow-2xl border-2 border-yellow-400/50"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-yellow-500/20 to-transparent rounded-xl" />
+                  <div className="absolute -inset-2 bg-gradient-to-r from-yellow-400/30 to-white/20 rounded-2xl blur-lg opacity-50 group-hover:opacity-75 transition-opacity duration-500" />
+                </div>
+                
+                {/* Trophy overlay icon */}
+                <div className="absolute top-4 right-4 bg-yellow-400/90 rounded-full p-3 shadow-lg">
+                  <div className="text-2xl">🏆</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {/* Champions League */}
             <div className="bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10 hover:bg-white/10 transition-all duration-300">
