@@ -68,39 +68,13 @@ export default function Home() {
             </div>
             
             <div className="relative animate-slide-up-delayed">
-              <div className="relative group flex justify-center">
-                {/* Main image container */}
-                <div className="relative">
-                  <img 
-                    src="@assets/Ronaldo-removebg-preview_1754898897304.png" 
-                    alt="Криштиану Роналду в форме Манчестер Юнайтед" 
-                    className="w-full h-auto max-w-md mx-auto drop-shadow-2xl group-hover:scale-105 transition-all duration-500 filter brightness-110"
-                  />
-                  
-                  {/* Glowing red background effect */}
-                  <div className="absolute inset-0 bg-gradient-radial from-red-500/20 via-red-600/10 to-transparent rounded-full blur-3xl opacity-70 group-hover:opacity-90 transition-opacity duration-500 -z-10" />
-                  
-                  {/* Manchester United themed decoration */}
-                  <div className="absolute -top-2 left-1/2 transform -translate-x-1/2 bg-red-600 text-white text-xs font-bold px-3 py-1 rounded-full border border-white/30">
-                    MANCHESTER UNITED
-                  </div>
-                  
-                  {/* CR7 Badge */}
-                  <div className="absolute top-8 -right-6 bg-gradient-to-r from-red-500 to-red-600 text-white font-bold text-lg px-4 py-2 rounded-full border-2 border-white/30 shadow-lg animate-pulse">
-                    CR7
-                  </div>
-                  
-                  {/* Number 7 decoration */}
-                  <div className="absolute bottom-8 -left-6 bg-gradient-to-r from-yellow-400 to-yellow-500 text-red-600 font-black text-3xl w-12 h-12 rounded-full flex items-center justify-center border-2 border-white/50 shadow-xl">
-                    7
-                  </div>
-                </div>
-                
-                {/* Floating football elements */}
-                <div className="absolute -top-8 -right-8 text-3xl animate-bounce opacity-80" style={{ animationDelay: '0.5s' }}>⚽</div>
-                <div className="absolute -bottom-8 -left-8 text-2xl animate-bounce opacity-80" style={{ animationDelay: '1.5s' }}>🏆</div>
-                <div className="absolute top-1/3 -left-12 text-xl animate-pulse opacity-60" style={{ animationDelay: '2s' }}>🔥</div>
-                <div className="absolute bottom-1/3 -right-12 text-xl animate-pulse opacity-60" style={{ animationDelay: '2.5s' }}>⭐</div>
+              <div className="relative group">
+                <img 
+                  src="https://images.unsplash.com/photo-1579952363873-27d3bfad9c0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                  alt="Криштиану Роналду" 
+                  className="w-full h-auto rounded-2xl shadow-2xl border-4 border-yellow-400/30"
+                />
+                <div className="absolute -inset-4 bg-gradient-to-r from-yellow-400/20 to-green-400/20 rounded-3xl blur-xl opacity-50 group-hover:opacity-75 transition-opacity duration-500" />
               </div>
             </div>
           </div>
